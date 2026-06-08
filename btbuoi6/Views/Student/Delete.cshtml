@@ -1,0 +1,16 @@
+@model btbuoi6.Models.Student
+
+@{
+    ViewData["Title"] = "Xóa sinh viên";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<div>
+    <p>Bạn có chắc muốn xóa sinh viên <strong>@Model.Name</strong> không?</p>
+    <form asp-action="Delete" method="get">
+        <input type="hidden" name="id" value="@Model.Id" />
+        <button type="submit" class="btn btn-danger">Delete</button>
+        <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+    </form>
+</div>
